@@ -1,0 +1,11 @@
+# Análisis espectroscópico (EDXRF y reflectancia/absorbancia)
+numpy>=1.26
+scipy>=1.11
+pandas>=2.1
+matplotlib>=3.8
+
+# Instrumentación y graficación en tiempo real por puerto serial (instrumentacion/lector_serial.py)
+# (Opcionales si solo se ejecutan los módulos de espectroscopía)
+PyQt5>=5.15
+pyqtgraph>=0.13
+pyserial>=3.5

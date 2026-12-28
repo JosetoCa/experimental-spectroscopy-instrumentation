@@ -1,0 +1,21 @@
+# Python bytecode y cachés
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Tomas previas locales y archivos comprimidos
+attachments/
+attachmentse/
+*.zip
+
+# Editores y sistema operativo
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
